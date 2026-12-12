@@ -1,1 +1,42 @@
-
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#100d24">
+  <title>JKT48 Rhythm Dream</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="app">
+    <header class="topbar"><div class="brand">JKT48 <span>RHYTHM DREAM</span></div><div class="tag">DEMO BUILD 0.1</div></header>
+    <section id="home" class="screen">
+      <div class="hero">
+        <div class="eyebrow">YOUR IDOL • YOUR STAGE</div>
+        <h1>Rhythm<br><em>Dream</em></h1>
+        <p>Feel the beat. Follow your dreams.</p>
+        <div class="member-card">
+          <div class="avatar">✦</div>
+          <div><b>YOUR CENTER</b><small>Character artwork coming soon</small></div>
+          <span class="rarity">★ R</span>
+        </div>
+        <button id="playBtn" class="primary">PLAY DEMO <span>▶</span></button>
+        <div class="fineprint">Original practice beat • Placeholder character</div>
+      </div>
+      <div class="home-side">
+        <div class="panel"><small>SELECTED SONG</small><h2>Dreaming Stage</h2><p>Original Demo Track</p><div class="song-meta"><span>☆ NORMAL</span><span>5 LANES</span><span>~45 SEC</span></div></div>
+        <div class="panel member-panel"><small>MEMBER COLLECTION</small><h2>Coming soon</h2><p>Officially licensed JKT48 member cards will appear here.</p></div>
+      </div>
+    </section>
+    <section id="game" class="screen hidden">
+      <div class="hud"><button id="exitBtn" class="ghost">✕ EXIT</button><div><small>SCORE</small><b id="score">000000</b></div><div><small>COMBO</small><b id="combo">0</b></div><div><small>ACCURACY</small><b id="accuracy">100.0%</b></div></div>
+      <div class="songline"><span>DREAMING STAGE</span><span id="judgement">GET READY</span></div>
+      <canvas id="gameCanvas"></canvas>
+      <div class="lane-hint"><span>A</span><span>S</span><span>D</span><span>F</span><span>G</span></div>
+      <div id="result" class="result hidden"><h2>LIVE COMPLETE!</h2><div id="finalScore">000000</div><p id="finalStats"></p><button id="againBtn" class="primary">PLAY AGAIN</button><button id="homeBtn" class="ghost">BACK TO HOME</button></div>
+    </section>
+    <footer>FAN-MADE PROTOTYPE • NOT AN OFFICIAL JKT48 PRODUCT</footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
