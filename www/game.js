@@ -18,5 +18,10 @@
  function laneFromX(x){return Math.max(0,Math.min(4,Math.floor(x/(canvas.clientWidth/5))))}
  canvas.addEventListener("pointerdown",e=>{e.preventDefault();judge(laneFromX(e.offsetX))});
  addEventListener("keydown",e=>{const i=keys.indexOf(e.key.toLowerCase());if(i>=0)judge(i)});
- $("playBtn").onclick=start;$("exitBtn").onclick=()=>{running=false;cancelAnimationFrame(raf);game.classList.add("hidden");home.classList.remove("hidden")};$("againBtn").onclick=start;$("homeBtn").onclick=()=>{$("exitBtn").click()};
+ window.startDemo = start;
+
+document.getElementById("playBtn").addEventListener("click", function(e) {
+    e.preventDefault();
+    start();
+});$("exitBtn").onclick=()=>{running=false;cancelAnimationFrame(raf);game.classList.add("hidden");home.classList.remove("hidden")};$("againBtn").onclick=start;$("homeBtn").onclick=()=>{$("exitBtn").click()};
 })();
